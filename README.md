@@ -2,7 +2,7 @@
 
 Portfólio profissional de Tiago de Morais Rocha, desenvolvedor full stack júnior e assistente de TI em Campo Grande/MS. O site apresenta minha trajetória, serviços (sistemas web, automações e integrações para comércios e negócios), projetos e canais de contato.
 
-🔗 **Demo:** https://portfolio-tiago-kappa.vercel.app
+🔗 **Demo:** https://portfolio-tiago-hazel.vercel.app
 
 ## O que tem no site
 
